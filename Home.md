@@ -6,7 +6,17 @@ A plug and play cross tabulation library in JavaScript
 
 ## Getting Started
 * Include the minified files in your app.
+```javascript
+<script src="compiled.0.2.0.min.js">
+<script src="crosstab.0.2.0.min.js">
+<link rel="stylesheet" href="dist/css/compiled.0.2.0.min.css">
+<link rel="stylesheet" href="dist/css/crosstab.0.2.0.min.css">
+```
 * Copy "img" and "font" folders to your app directories and specify the path at "**CrossTab.assetsPath**".
+Example
+```javascript
+CrossTab.assetsPath = "./lib/"
+```
 
 ## APIs
 
@@ -56,7 +66,6 @@ options : {
     onSaveClick: onSaveClick,
     customTabName: "New Tab",
     addTabCallback: afterTabAdded,
-    data_set_id: data_set.id,
     customMainTabName: "My Data Cards",
     mainTabCallback: showAllSavedViewsPage,
     displayColumn: displayColumnOrNot,
