@@ -1,8 +1,8 @@
 # Pivot-Chart-API
 A plug and play cross tabulation library in JavaScript
 
-* [Getting Started](## Getting Started)
-* [APIs](## APIs)
+* [Getting Started](page## Getting Started)
+* [APIs](page## APIs)
 
 ## Getting Started
 * Include the minified files in your app.
@@ -10,10 +10,10 @@ A plug and play cross tabulation library in JavaScript
 
 ## APIs
 
-* CrossTab.assetsPath
-* CrossTab.init(options)
-* CrossTab.loadSavedView(options)
-* CrossTab.saveActiveTab()
+* **CrossTab.assetsPath** : Specifies the path to the "img" and "fonts" folders.
+* **CrossTab.init(options)** : Initialises the API.
+* **CrossTab.loadSavedView(options)** : Opens a saved chart.
+* **CrossTab.saveActiveTab()** : Saves the snapshot of a chart.
 
 
 
