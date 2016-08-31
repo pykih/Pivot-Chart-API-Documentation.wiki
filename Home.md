@@ -1,8 +1,8 @@
 # Pivot-Chart-API
 A plug and play cross tabulation library in JavaScript
 
-* [Getting Started](##Getting Started)
-* [APIs](##APIs)
+* [Getting Started](#getting-started)
+* [APIs](#apis)
 
 ## Getting Started
 * Include the minified files in your app.
