@@ -11,12 +11,12 @@ A plug and play cross tabulation library in JavaScript
 ## APIs
 
 * **CrossTab.assetsPath** : Specifies the path to the "img" and "fonts" folders.
-* **[CrossTab.init(_options_)](#crosstabinitoptions)**
-* **CrossTab.loadSavedView(options)**
-* **CrossTab.saveActiveTab()** 
+* **[CrossTab.init(_options_)](#init)**
+* **[CrossTab.loadSavedView(options)](#load)**
+* **[CrossTab.saveActiveTab()](#save)** 
 
 
-**CrossTab.init(**_options_**)**. <br>
+<a name="init"></a> **CrossTab.init(**_options_**)**. <br>
 Initialises the API. <br>
 `options : {` <br>
 &nbsp;&nbsp;`selector: The <div> to load pivot-chart,`<br>
@@ -48,7 +48,7 @@ Initialises the API. <br>
 &nbsp;&nbsp;`onNoDataCallbackParams: //parameters for above callback` <br>
 &nbsp;`}` <br>
 
-**CrossTab.loadSavedView(**_options_**)**. <br>
+ <a name="load"></a>**CrossTab.loadSavedView(**_options_**)**.<br>
 Opens a saved chart. <br>
 _`options`_`: {`<br>
 &nbsp;&nbsp;`selector: //mandatory,` <br>
@@ -64,7 +64,7 @@ _`options`_`: {`<br>
 &nbsp;&nbsp;`switchTabCallback: //same as init` <br> 
 &nbsp;&nbsp;`}` <br>
 
-**CrossTab.saveActiveTab()**. <br>
+<a name="save"></a>**CrossTab.saveActiveTab()**. <br>
 Saves the snapshot of a chart. <br>
 
 _`result object`_`: {`<br>
