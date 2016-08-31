@@ -16,68 +16,108 @@ A plug and play cross tabulation library in JavaScript
 * **[CrossTab.saveActiveTab()](#save)** 
 
 
-<a name="init"></a> **CrossTab.init(**_options_**)**. 
+<a name="init"></a> **CrossTab.init**.<br>
+```javascript
+CrossTab.init({
+	...
+})
+```
 Initialises the API.
+The options attributes are:
+* selector: The container to load pivot-chart
+* monitorEvents: Set 'true' to log the events via APIs
+* monitorErrors: Set 'true' to log the errors via APIs
+* mode: choose tracking mode in heap ("development" or "production").
+* trackingIdentifier: User identifier for heap tracking.
+* showSaveButton: To show save button.
+* onSaveClick: Callback for save button
+* customTabName: Custom tab name.
+* addTabCallback: Callback when new tab is added returns blank div so user can add custom content,
+* customMainTabName: Custom main tab name.
+* mainTabCallback: Callback when main tab is clicked, returns a blank div if it is not present and return the div so user can add custom content.
+* displayColumn: Custom tab name.
+* callbackForNewTab: When a tab is added it return the reference of the new tab which gets added in tab bar.
+* switchTabCallback: Callback for tab switch, 
+* onNoDataCallback: Callback when no data is present in dataset, 
+* onNoDataCallbackParams: Parameters for above callback 
+
+Sample Object:
 ```javascript
 options : { 
-	selector: The <div> to load pivot-chart,
+	selector: "crosstab",
 	monitorEvents: true,
 	monitorErrors: true,
-	mode: "development" \ "production",
-	trackingIdentifier: //user identifier for heap tracking,
-	if using from inside an App 
-		{ 
-		fromApp: true, 
-		tableName: table_name, 
-		connectionParams: connection_params, 
-		meta_data: JSON.parse(data_set.formatted_columns) 
-		} 
-	if using directly as standlone lib 
+	mode: "production",
+	trackingIdentifier: 
 		{ 
 		url: data 
-		}
-	showSaveButton: true //to show save button, 
-	onSaveClick: //callback for save button, 
-	customTabName: "New Tab" // custom tab name, 
-	addTabCallback: //callback when new tab is added returns blank div so user can add custom content, 
-	customMainTabName: "My Data Cards" // custom main tab name, 
-	mainTabCallback: //callback when main tab is clicked, returns a blank div if it is not present and return the div so user can add custom content 
-	displayColumn: displayColumnOrNot, 
-	callbackForNewTab: // when a tab is added it return the reference of the new tab which gets added in tab bar, 
-	switchTabCallback: //callback for tab switch, 
-	onNoDataCallback: //callback when no data is present in dataset, 
-	onNoDataCallbackParams: //parameters for above callback 
+		},
+	showSaveButton: true,
+    onSaveClick: onSaveClick,
+    customTabName: "New Tab",
+    addTabCallback: afterTabAdded,
+    data_set_id: data_set.id,
+    customMainTabName: "My Data Cards",
+    mainTabCallback: showAllSavedViewsPage,
+    displayColumn: displayColumnOrNot,
+    callbackForNewTab: callbackForNewTab,
+    switchTabCallback: switchTabCallback,
+    onNoDataCallback: onNoDataCallback,
+    onNoDataCallbackParams: data_set
 }
 ```
 
- <a name="load"></a>**CrossTab.loadSavedView(**_options_**)**.
+ <a name="load"></a>**CrossTab.loadSavedView**. <br>
+ ```javascript
+CrossTab.loadSavedView({
+	...
+})
+```
 Opens a saved chart.
+
+The options attributes are:
+* selector: The container to load pivot-chart
+* view: Set 'true' to log the events via APIs
+* monitorErrors: Set 'true' to log the errors via APIs
+* showSaveButton: To show save button.
+* onSaveClick: Callback for save button
+* customTabName: Custom tab name.
+* addTabCallback: Callback when new tab is added returns blank div so user can add custom content,
+* customMainTabName: Custom main tab name.
+* mainTabCallback: Callback when main tab is clicked, returns a blank div if it is not present and return the div so user can add custom content.
+* displayColumn: Custom tab name.
+* callbackForNewTab: When a tab is added it return the reference of the new tab which gets added in tab bar.
+* switchTabCallback: Callback for tab switch, 
+
+Sample Object:
 ```javascript
-_options_: {
-	selector: //mandatory, 
-	view: //saved view object, 
-	showSaveButton: //same as init, 
-	onSaveClick: //same as init, 
-	customTabName: //same as init, 
-	addTabCallback: //same as init, 
-	customMainTabName: //same as init, 
-	mainTabCallback: //same as init,
-	displayColumn: //same as init, 
-	callbackForNewTab: //same as init, 
-	switchTabCallback: //same as init  
+options: {
+	selector: "crosstab", 
+	view: saved_view_object, 
+	showSaveButton: true,
+    onSaveClick: onSaveClick,
+    customTabName: "New Tab",
+    addTabCallback: afterTabAdded,
+	customMainTabName: "My Data Cards",
+    mainTabCallback: showAllSavedViewsPage,
+    displayColumn: displayColumnOrNot,
+    callbackForNewTab: callbackForNewTab,
+    switchTabCallback: switchTabCallback,
 }
 ```
 
-<a name="save"></a>**CrossTab.saveActiveTab()**. 
+<a name="save"></a>**CrossTab.saveActiveTab()**. <br>
 Saves the snapshot of a chart. 
 ```javascript
-_result object_: {
+result object: {
 { 
-	view : { 
-		"title" : //tab title, 
-		"view_type": //tab viz type, 
-		"scratchpad": //scratchpad content, 
-		"pykquery_object": //crosstab data config object  
-		} 
+	view : {
+			"title" : "mainview_1",
+			"view_type": "cross_tabulation",
+			"scratchpad": "Sample text",
+			"pykquery_object": {
+				...
+				}
+			} 
 }
 ```
