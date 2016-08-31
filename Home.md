@@ -11,9 +11,19 @@ A plug and play cross tabulation library in JavaScript
 ## APIs
 
 * **CrossTab.assetsPath** : Specifies the path to the "img" and "fonts" folders.
-* **CrossTab.init(options)** : Initialises the API.
-* **CrossTab.loadSavedView(options)** : Opens a saved chart.
-* **CrossTab.saveActiveTab()** : Saves the snapshot of a chart.
+* **[CrossTab.init(_options_)](#crosstabinitoptions)**
+* **CrossTab.loadSavedView(options)**
+* **CrossTab.saveActiveTab()** 
+
+
+**CrossTab.init(**_options_**)**. <br>
+Initialises the API. <br>
+
+**CrossTab.loadSavedView(**_options_**)**. <br>
+Opens a saved chart. <br>
+
+**CrossTab.saveActiveTab()**. <br>
+Saves the snapshot of a chart. <br>
 
 
 
