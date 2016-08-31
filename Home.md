@@ -24,13 +24,13 @@ CrossTab.init({
 ```
 Initialises the API.
 The options attributes are:
-* selector: The container to load pivot-chart
-* monitorEvents: Set 'true' to log the events via APIs
-* monitorErrors: Set 'true' to log the errors via APIs
+* selector: The container to load pivot-chart.
+* monitorEvents: Set 'true' to log the events via APIs.
+* monitorErrors: Set 'true' to log the errors via APIs.
 * mode: choose tracking mode in heap ("development" or "production").
 * trackingIdentifier: User identifier for heap tracking.
 * showSaveButton: To show save button.
-* onSaveClick: Callback for save button
+* onSaveClick: Callback for save button.
 * customTabName: Custom tab name.
 * addTabCallback: Callback when new tab is added returns blank div so user can add custom content,
 * customMainTabName: Custom main tab name.
@@ -76,11 +76,11 @@ CrossTab.loadSavedView({
 Opens a saved chart.
 
 The options attributes are:
-* selector: The container to load pivot-chart
-* view: Set 'true' to log the events via APIs
-* monitorErrors: Set 'true' to log the errors via APIs
+* selector: The container to load pivot-chart.
+* view: Set 'true' to log the events via APIs.
+* monitorErrors: Set 'true' to log the errors via APIs.
 * showSaveButton: To show save button.
-* onSaveClick: Callback for save button
+* onSaveClick: Callback for save button.
 * customTabName: Custom tab name.
 * addTabCallback: Callback when new tab is added returns blank div so user can add custom content,
 * customMainTabName: Custom main tab name.
@@ -107,7 +107,12 @@ options: {
 ```
 
 <a name="save"></a>**CrossTab.saveActiveTab()**. <br>
-Saves the snapshot of a chart. 
+Saves the snapshot of a chart.
+The view attributes are:
+* title: The title of the tab.
+* view_type: Tab visualization type.
+* scratchpad: Crosstab data config object.
+* pykquery_object: Set 'true' to log the errors via APIs.
 ```javascript
 result object: {
 { 
