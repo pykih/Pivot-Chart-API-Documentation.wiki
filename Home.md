@@ -7,10 +7,10 @@ A plug and play cross tabulation library in JavaScript
 ## Getting Started
 * Include the minified files in your app.
 ```javascript
-<script src="compiled.0.2.0.min.js">
-<script src="crosstab.0.2.0.min.js">
-<link rel="stylesheet" href="dist/css/compiled.0.2.0.min.css">
-<link rel="stylesheet" href="dist/css/crosstab.0.2.0.min.css">
+<script type="text/javascript" src="compiled.0.2.0.min.js">
+<script type="text/javascript" src="crosstab.0.2.0.min.js">
+<link rel="stylesheet" href="compiled.0.2.0.min.css">
+<link rel="stylesheet" href="crosstab.0.2.0.min.css">
 ```
 * Copy "img" and "font" folders to your app directories and specify the path at "**CrossTab.assetsPath**".
 Example
