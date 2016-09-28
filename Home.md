@@ -45,7 +45,7 @@ The options attributes are:
 * addTabCallback: Callback when new tab is added returns blank div so user can add custom content.
 * customMainTabName: Custom main tab name.
 * mainTabCallback: Callback when main tab is clicked, returns a blank div if it is not present and return the div so user can add custom content.
-* displayColumn: Custom column name.
+* displayColumn: Callback for hiding a specific column. It takes the metadata object and the column name as input. Returns ```true``` for columns which are displayed and ```false``` for hidden columns.
 * callbackForNewTab: When a tab is added it returns the reference of the new tab which gets added in tab bar.
 * switchTabCallback: Callback for tab switch.
 * onNoDataCallback: Callback when no data is present in dataset.
